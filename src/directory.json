@@ -1,0 +1,720 @@
+{
+  "generatedAt": "2026-12-23T13:38:17.265Z",
+  "chains": [
+    {
+      "id": "ADA",
+      "alias": "ADA",
+      "status": "confirmed"
+    },
+    {
+      "id": "ALGO",
+      "alias": "ALGO",
+      "status": "confirmed"
+    },
+    {
+      "id": "AO",
+      "alias": "AO",
+      "status": "suspended"
+    },
+    {
+      "id": "APTOS",
+      "alias": "Aptos / APTOS",
+      "status": "confirmed"
+    },
+    {
+      "id": "AR",
+      "alias": "AR",
+      "status": "confirmed"
+    },
+    {
+      "id": "ARBI",
+      "alias": "Arbitrum One / Arbitrum One(USDT0)",
+      "status": "confirmed"
+    },
+    {
+      "id": "ARBINOVA",
+      "alias": "Arbitrum Nova",
+      "status": "suspended"
+    },
+    {
+      "id": "ARC",
+      "alias": "Arc Network",
+      "status": "confirmed"
+    },
+    {
+      "id": "ATOM",
+      "alias": "ATOM",
+      "status": "confirmed"
+    },
+    {
+      "id": "AVAIL",
+      "alias": "AVAIL",
+      "status": "confirmed"
+    },
+    {
+      "id": "AXL",
+      "alias": "AXL",
+      "status": "confirmed"
+    },
+    {
+      "id": "BASE",
+      "alias": "Base Mainnet",
+      "status": "confirmed"
+    },
+    {
+      "id": "BBN",
+      "alias": "Babylon",
+      "status": "confirmed"
+    },
+    {
+      "id": "BCH",
+      "alias": "Bitcoin Cash",
+      "status": "confirmed"
+    },
+    {
+      "id": "BERA",
+      "alias": "Berachain",
+      "status": "confirmed"
+    },
+    {
+      "id": "BLAST",
+      "alias": "Blast",
+      "status": "suspended"
+    },
+    {
+      "id": "BOUNCEBIT",
+      "alias": "BounceBit",
+      "status": "suspended"
+    },
+    {
+      "id": "BSC",
+      "alias": "BEP20 / BNB Smart Chain / BSC (BEP20)",
+      "status": "confirmed"
+    },
+    {
+      "id": "BTC",
+      "alias": "Bitcoin",
+      "status": "confirmed"
+    },
+    {
+      "id": "CAMP",
+      "alias": "Camp",
+      "status": "suspended"
+    },
+    {
+      "id": "CANTON",
+      "alias": "Canton",
+      "status": "confirmed"
+    },
+    {
+      "id": "CAVAX",
+      "alias": "AVAX-C Chain / CAVAX",
+      "status": "confirmed"
+    },
+    {
+      "id": "CELESTIA",
+      "alias": "Celestia",
+      "status": "confirmed"
+    },
+    {
+      "id": "CELO",
+      "alias": "CELO",
+      "status": "confirmed"
+    },
+    {
+      "id": "CHILIZ",
+      "alias": "Chiliz Chain",
+      "status": "suspended"
+    },
+    {
+      "id": "CMP",
+      "alias": "Caduceus",
+      "status": "suspended"
+    },
+    {
+      "id": "CODEX",
+      "alias": "Codex",
+      "status": "confirmed"
+    },
+    {
+      "id": "CORE",
+      "alias": "CORE",
+      "status": "confirmed"
+    },
+    {
+      "id": "CORN",
+      "alias": "CORN",
+      "status": "suspended"
+    },
+    {
+      "id": "CSPR",
+      "alias": "Casper",
+      "status": "confirmed"
+    },
+    {
+      "id": "DGB",
+      "alias": "DGB",
+      "status": "suspended"
+    },
+    {
+      "id": "DOGE",
+      "alias": "Dogecoin",
+      "status": "suspended"
+    },
+    {
+      "id": "DOTAH",
+      "alias": "Polkadot AssetHub",
+      "status": "confirmed"
+    },
+    {
+      "id": "DYDX",
+      "alias": "DYDX",
+      "status": "confirmed"
+    },
+    {
+      "id": "DYM",
+      "alias": "Dymension Chain",
+      "status": "confirmed"
+    },
+    {
+      "id": "DYMEVM",
+      "alias": "Dymension EVM",
+      "status": "confirmed"
+    },
+    {
+      "id": "ECLIPSE",
+      "alias": "ECLIPSE",
+      "status": "suspended"
+    },
+    {
+      "id": "EGLD",
+      "alias": "EGLD",
+      "status": "confirmed"
+    },
+    {
+      "id": "ENJIN",
+      "alias": "Enjin",
+      "status": "confirmed"
+    },
+    {
+      "id": "EOS",
+      "alias": "Vaulta",
+      "status": "confirmed"
+    },
+    {
+      "id": "ETC",
+      "alias": "Ethereum Classic",
+      "status": "confirmed"
+    },
+    {
+      "id": "ETH",
+      "alias": "ERC20 / Ethereum",
+      "status": "confirmed"
+    },
+    {
+      "id": "ETHF",
+      "alias": "ETHF",
+      "status": "suspended"
+    },
+    {
+      "id": "ETHW",
+      "alias": "ETHW",
+      "status": "confirmed"
+    },
+    {
+      "id": "FIL",
+      "alias": "Filecoin",
+      "status": "confirmed"
+    },
+    {
+      "id": "FITFI",
+      "alias": "STEP",
+      "status": "suspended"
+    },
+    {
+      "id": "FLOW",
+      "alias": "FLOW",
+      "status": "confirmed"
+    },
+    {
+      "id": "FLR",
+      "alias": "FLR",
+      "status": "confirmed"
+    },
+    {
+      "id": "FOGO",
+      "alias": "FOGO",
+      "status": "confirmed"
+    },
+    {
+      "id": "FRAXTAL",
+      "alias": "FRAXTAL",
+      "status": "confirmed"
+    },
+    {
+      "id": "HBAR",
+      "alias": "HBAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "HUMANITY",
+      "alias": "Humanity",
+      "status": "suspended"
+    },
+    {
+      "id": "HVH",
+      "alias": "HVH",
+      "status": "suspended"
+    },
+    {
+      "id": "HYPEREVM",
+      "alias": "HyerEVM / HyperEVM",
+      "status": "confirmed"
+    },
+    {
+      "id": "ICP",
+      "alias": "ICP",
+      "status": "confirmed"
+    },
+    {
+      "id": "ICX",
+      "alias": "ICX",
+      "status": "suspended"
+    },
+    {
+      "id": "IMMUTABLE",
+      "alias": "Immutable zkEVM",
+      "status": "suspended"
+    },
+    {
+      "id": "INIT",
+      "alias": "Initia",
+      "status": "suspended"
+    },
+    {
+      "id": "INJ",
+      "alias": "INJ",
+      "status": "confirmed"
+    },
+    {
+      "id": "KAS",
+      "alias": "Kaspa",
+      "status": "confirmed"
+    },
+    {
+      "id": "KAVA",
+      "alias": "KAVA",
+      "status": "confirmed"
+    },
+    {
+      "id": "KAVAEVM",
+      "alias": "KAVAEVM",
+      "status": "suspended"
+    },
+    {
+      "id": "KDA",
+      "alias": "KDA",
+      "status": "suspended"
+    },
+    {
+      "id": "KLAY",
+      "alias": "KAIA",
+      "status": "confirmed"
+    },
+    {
+      "id": "KON",
+      "alias": "KON",
+      "status": "suspended"
+    },
+    {
+      "id": "KROMA",
+      "alias": "KROMA",
+      "status": "suspended"
+    },
+    {
+      "id": "KSMAH",
+      "alias": "Kusama Asset Hub",
+      "status": "confirmed"
+    },
+    {
+      "id": "LINEA",
+      "alias": "LINEA",
+      "status": "confirmed"
+    },
+    {
+      "id": "LTC",
+      "alias": "LTC",
+      "status": "confirmed"
+    },
+    {
+      "id": "LUK",
+      "alias": "Luniverse",
+      "status": "suspended"
+    },
+    {
+      "id": "LUNA",
+      "alias": "Terra Classic",
+      "status": "confirmed"
+    },
+    {
+      "id": "LUNANEW",
+      "alias": "Terra",
+      "status": "confirmed"
+    },
+    {
+      "id": "MANTA",
+      "alias": "Manta Pacific Mainnet",
+      "status": "confirmed"
+    },
+    {
+      "id": "MANTLE",
+      "alias": "Mantle Mainnet / Mantle Network / Mantle Network(USDT0)",
+      "status": "confirmed"
+    },
+    {
+      "id": "MANTRA",
+      "alias": "MANTRA",
+      "status": "confirmed"
+    },
+    {
+      "id": "MATIC",
+      "alias": "Polygon",
+      "status": "confirmed"
+    },
+    {
+      "id": "MEGAETH",
+      "alias": "MegaETH",
+      "status": "confirmed"
+    },
+    {
+      "id": "MERLIN",
+      "alias": "Merlin Chain",
+      "status": "confirmed"
+    },
+    {
+      "id": "MILK",
+      "alias": "MilkyWay",
+      "status": "suspended"
+    },
+    {
+      "id": "MINA",
+      "alias": "MINA",
+      "status": "confirmed"
+    },
+    {
+      "id": "MODE",
+      "alias": "MODE",
+      "status": "suspended"
+    },
+    {
+      "id": "MONAD",
+      "alias": "Monad",
+      "status": "confirmed"
+    },
+    {
+      "id": "MOVE",
+      "alias": "Movement Network",
+      "status": "confirmed"
+    },
+    {
+      "id": "NEAR",
+      "alias": "NEAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "NEM",
+      "alias": "NEM",
+      "status": "suspended"
+    },
+    {
+      "id": "NIBI",
+      "alias": "NIBI",
+      "status": "suspended"
+    },
+    {
+      "id": "NILLION",
+      "alias": "NILLION",
+      "status": "suspended"
+    },
+    {
+      "id": "OAS",
+      "alias": "OAS",
+      "status": "suspended"
+    },
+    {
+      "id": "OMEGA",
+      "alias": "OMEGA",
+      "status": "suspended"
+    },
+    {
+      "id": "ONE",
+      "alias": "ONE",
+      "status": "suspended"
+    },
+    {
+      "id": "OP",
+      "alias": "OP Mainnet",
+      "status": "confirmed"
+    },
+    {
+      "id": "PLASMA",
+      "alias": "Plasma",
+      "status": "confirmed"
+    },
+    {
+      "id": "PLUME",
+      "alias": "PLUME",
+      "status": "confirmed"
+    },
+    {
+      "id": "POKT",
+      "alias": "POKT",
+      "status": "suspended"
+    },
+    {
+      "id": "QTUM",
+      "alias": "QTUM",
+      "status": "confirmed"
+    },
+    {
+      "id": "ROBINHOOD",
+      "alias": "Robinhood Chain",
+      "status": "confirmed"
+    },
+    {
+      "id": "ROSE",
+      "alias": "ROSE",
+      "status": "confirmed"
+    },
+    {
+      "id": "RUNE",
+      "alias": "THORChain",
+      "status": "confirmed"
+    },
+    {
+      "id": "RVN",
+      "alias": "RVN",
+      "status": "confirmed"
+    },
+    {
+      "id": "SC",
+      "alias": "Siacoin",
+      "status": "confirmed"
+    },
+    {
+      "id": "SCROLL",
+      "alias": "Scroll",
+      "status": "confirmed"
+    },
+    {
+      "id": "SCRT",
+      "alias": "SCRT",
+      "status": "suspended"
+    },
+    {
+      "id": "SEIEVM",
+      "alias": "SEIEVM",
+      "status": "confirmed"
+    },
+    {
+      "id": "SOL",
+      "alias": "SOL / Solana / SOLANA",
+      "status": "confirmed"
+    },
+    {
+      "id": "SOMNIA",
+      "alias": "Somnia",
+      "status": "confirmed"
+    },
+    {
+      "id": "SONIC",
+      "alias": "Sonic",
+      "status": "confirmed"
+    },
+    {
+      "id": "STABLE",
+      "alias": "STABLE",
+      "status": "confirmed"
+    },
+    {
+      "id": "STARKNET",
+      "alias": "Starknet",
+      "status": "suspended"
+    },
+    {
+      "id": "STORY",
+      "alias": "Data Network",
+      "status": "confirmed"
+    },
+    {
+      "id": "STX",
+      "alias": "Stacks",
+      "status": "confirmed"
+    },
+    {
+      "id": "SUI",
+      "alias": "SUI",
+      "status": "confirmed"
+    },
+    {
+      "id": "SUPRA",
+      "alias": "SUPRA",
+      "status": "suspended"
+    },
+    {
+      "id": "TAIKO",
+      "alias": "Taiko Chain",
+      "status": "confirmed"
+    },
+    {
+      "id": "TENET",
+      "alias": "TENET",
+      "status": "suspended"
+    },
+    {
+      "id": "THETA",
+      "alias": "THETA",
+      "status": "confirmed"
+    },
+    {
+      "id": "TON",
+      "alias": "Ton / TON",
+      "status": "confirmed"
+    },
+    {
+      "id": "TRX",
+      "alias": "TRC20 / TRX",
+      "status": "confirmed"
+    },
+    {
+      "id": "VALUECHAIN",
+      "alias": "ValueChain",
+      "status": "confirmed"
+    },
+    {
+      "id": "VANA",
+      "alias": "VANA",
+      "status": "confirmed"
+    },
+    {
+      "id": "VECHAIN",
+      "alias": "VeChain",
+      "status": "confirmed"
+    },
+    {
+      "id": "VENOM",
+      "alias": "VENOM",
+      "status": "suspended"
+    },
+    {
+      "id": "VIC",
+      "alias": "Viction",
+      "status": "suspended"
+    },
+    {
+      "id": "WAVES",
+      "alias": "Waves",
+      "status": "confirmed"
+    },
+    {
+      "id": "WAXP",
+      "alias": "WAX",
+      "status": "confirmed"
+    },
+    {
+      "id": "WEMIX",
+      "alias": "WEMIX",
+      "status": "confirmed"
+    },
+    {
+      "id": "XAI",
+      "alias": "XAI",
+      "status": "confirmed"
+    },
+    {
+      "id": "XAVAX",
+      "alias": "AVAX",
+      "status": "confirmed"
+    },
+    {
+      "id": "XDC",
+      "alias": "XDC",
+      "status": "confirmed"
+    },
+    {
+      "id": "XEC",
+      "alias": "XEC",
+      "status": "suspended"
+    },
+    {
+      "id": "XION",
+      "alias": "Verona Chain",
+      "status": "confirmed"
+    },
+    {
+      "id": "XLM",
+      "alias": "Stellar Lumens / XLM",
+      "status": "confirmed"
+    },
+    {
+      "id": "XRP",
+      "alias": "XRP",
+      "status": "confirmed"
+    },
+    {
+      "id": "XTZ",
+      "alias": "tezos",
+      "status": "confirmed"
+    },
+    {
+      "id": "XYM",
+      "alias": "XYM",
+      "status": "suspended"
+    },
+    {
+      "id": "ZEROGRAVITY",
+      "alias": "Zero Gravity",
+      "status": "confirmed"
+    },
+    {
+      "id": "ZETA",
+      "alias": "ZetaChain",
+      "status": "suspended"
+    },
+    {
+      "id": "ZETAEVM",
+      "alias": "ZetaChain EVM",
+      "status": "suspended"
+    },
+    {
+      "id": "ZIG",
+      "alias": "ZIGChain",
+      "status": "confirmed"
+    },
+    {
+      "id": "ZILEVM",
+      "alias": "ZILEVM",
+      "status": "suspended"
+    },
+    {
+      "id": "ZIRCUIT",
+      "alias": "ZIRCUIT",
+      "status": "suspended"
+    },
+    {
+      "id": "ZKFAIR",
+      "alias": "ZKFair",
+      "status": "suspended"
+    },
+    {
+      "id": "ZKSYNC",
+      "alias": "zkSync Lite",
+      "status": "suspended"
+    },
+    {
+      "id": "ZKV2",
+      "alias": "zkSync Era / ZKsync Era",
+      "status": "confirmed"
+    }
+  ]
+}

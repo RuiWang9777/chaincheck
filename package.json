@@ -1,0 +1,50 @@
+{
+  "name": "chaincheck",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "catalog": "node scripts/import.mjs",
+    "report": "npm test && node --import tsx scripts/report.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.0.1",
+    "@noble/hashes": "^2.0.1",
+    "@scure/base": "^2.0.0",
+    "@scure/btc-signer": "^2.0.0",
+    "@scure/starknet": "^2.0.0",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cosmjs/encoding": "^0.39.0",
+    "@emurgo/cardano-serialization-lib-nodejs": "^17.0.0",
+    "@polkadot/util-crypto": "^14.0.3",
+    "@stacks/transactions": "^7.8.0",
+    "@stellar/stellar-base": "^15.0.0",
+    "@ton/core": "^0.63.0",
+    "@ton/crypto": "^3.3.0",
+    "@ton/ton": "^16.0.0",
+    "@trustwallet/wallet-core": "^4.11.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@waves/ts-lib-crypto": "^1.5.3",
+    "algosdk": "^3.9.0",
+    "bitcoinjs-lib": "^7.0.0",
+    "ethers": "^6.15.0",
+    "mina-signer": "^4.1.0",
+    "prettier": "^3.6.0",
+    "ripple-keypairs": "^4.0.0",
+    "starknet": "^11.14.2",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0"
+  }
+}
